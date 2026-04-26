@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Teman Satwa Veterinary Hospital and Zoo — Where Science Meets Animal Love. Bogor, Indonesia." />
+  <meta name="theme-color" content="#1A3C2E" />
+  <title>Teman Satwa — Veterinary Hospital &amp; Zoo</title>
+
+  <!-- Favicon: animated paw-in-heart -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path fill='%231A3C2E' d='M32 58 C12 44 4 30 12 18 C18 8 30 12 32 22 C34 12 46 8 52 18 C60 30 52 44 32 58 Z'/><circle cx='22' cy='28' r='4' fill='%23F4A847'/><circle cx='32' cy='22' r='4' fill='%23F4A847'/><circle cx='42' cy='28' r='4' fill='%23F4A847'/><ellipse cx='32' cy='38' rx='8' ry='6' fill='%23F4A847'/></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/sections.css" />
+</head>
+<body>
+
+  <!-- 01. Preloader -->
+  <div class="preloader" data-preloader>
+    <svg class="preloader__paw" viewBox="0 0 200 200" aria-hidden="true">
+      <g fill="none" stroke="#F8F5EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="60" cy="80" r="14" />
+        <circle cx="100" cy="60" r="14" />
+        <circle cx="140" cy="80" r="14" />
+        <ellipse cx="100" cy="130" rx="32" ry="24" />
+      </g>
+    </svg>
+    <div class="preloader__label">Teman Satwa</div>
+    <div class="preloader__progress"><span data-preloader-bar></span></div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" data-cursor aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+    <div class="cursor__label" data-cursor-label></div>
+  </div>
+
+  <!-- 02. Navigation -->
+  <header class="nav" data-nav>
+    <a href="#top" class="nav__brand" data-cursor-target="link">
+      <svg class="nav__logo" viewBox="0 0 40 40" aria-hidden="true">
+        <path fill="currentColor" d="M20 36 C8 28 4 20 8 12 C12 5 19 7 20 13 C21 7 28 5 32 12 C36 20 32 28 20 36 Z" />
+        <path fill="#F4A847" d="M20 22 c-3 0 -5 2 -5 5 c0 3 2 5 5 5 s5 -2 5 -5 c0 -3 -2 -5 -5 -5 z" />
+      </svg>
+      <span class="nav__wordmark">Teman Satwa</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#services" data-cursor-target="link">Services</a>
+      <a href="#species" data-cursor-target="link">Species</a>
+      <a href="#tools" data-cursor-target="link">Tools</a>
+      <a href="#doctors" data-cursor-target="link">Doctors</a>
+      <a href="#facility" data-cursor-target="link">Facility</a>
+      <a href="#knowledge" data-cursor-target="link">Knowledge</a>
+      <a href="#emergency" data-cursor-target="link" class="nav__emergency"><i class="ri-alarm-warning-line"></i> Emergency</a>
+    </nav>
+    <a href="#book" class="btn btn--accent nav__cta" data-cursor-target="cta">Book a Visit <i class="ri-arrow-right-up-line"></i></a>
+    <button class="nav__toggle" data-nav-toggle aria-label="Toggle navigation"><i class="ri-menu-line"></i></button>
+  </header>
+
+  <main id="top">
+
+    <!-- 03. Hero -->
+    <section class="hero" data-section="hero" data-theme="light">
+      <div class="hero__media">
+        <div class="hero__slide is-active" style="--img:url('https://images.unsplash.com/photo-1599443015574-be5fe8a05783?auto=format&fit=crop&w=1800&q=80')"></div>
+        <div class="hero__slide" style="--img:url('https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=1800&q=80')"></div>
+        <div class="hero__slide" style="--img:url('https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=1800&q=80')"></div>
+        <div class="hero__slide" style="--img:url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1800&q=80')"></div>
+        <div class="hero__slide" style="--img:url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1800&q=80')"></div>
+        <div class="hero__slide" style="--img:url('https://images.unsplash.com/photo-1591608971376-eafb01b1b9e0?auto=format&fit=crop&w=1800&q=80')"></div>
+      </div>
+      <div class="hero__veil"></div>
+      <div class="hero__inner">
+        <div class="hero__eyebrow"><span class="dot"></span> Bogor · Indonesia · est. 2015</div>
+        <h1 class="hero__title">
+          <span class="serif">Every Life</span>
+          <span class="sans">Deserves</span>
+          <span class="serif italic">expert care</span>
+        </h1>
+        <div class="hero__rotator" data-hero-rotator>
+          <p class="is-active">"Your pet's health is our greatest purpose."</p>
+          <p>"From first breath to golden years — we are with you."</p>
+          <p>"Not just treated. Truly cared for."</p>
+          <p>"Because they cannot speak for themselves, we listen harder."</p>
+        </div>
+        <div class="hero__ctas">
+          <a href="#book" class="btn btn--primary" data-cursor-target="cta">Book Appointment <i class="ri-arrow-right-line"></i></a>
+          <a href="#emergency" class="btn btn--ghost" data-cursor-target="cta"><i class="ri-phone-line"></i> Emergency 24/7</a>
+        </div>
+        <div class="hero__meta">
+          <div><strong>+62 800-SATWA-24</strong><span>Emergency hotline</span></div>
+          <div><strong>Mon–Sat 08:00–21:00</strong><span>General hours</span></div>
+          <div><strong>25+ Vets</strong><span>Licensed PDHI</span></div>
+        </div>
+      </div>
+      <div class="hero__scroll" data-cursor-target="link"><span>Scroll</span><i class="ri-arrow-down-line"></i></div>
+    </section>
+
+    <!-- 04. Stats Strip -->
+    <section class="stats" data-section="stats" data-theme="dark">
+      <div class="stats__marquee" data-marquee>
+        <div class="stats__track">
+          <span><i class="ri-paw-print-line"></i> Teman Satwa</span>
+          <span><i class="ri-heart-pulse-line"></i> Where science meets animal love</span>
+          <span><i class="ri-stethoscope-line"></i> Licensed PDHI veterinarians</span>
+          <span><i class="ri-shield-check-line"></i> ISO-7 surgical theater</span>
+          <span><i class="ri-paw-print-line"></i> Teman Satwa</span>
+          <span><i class="ri-heart-pulse-line"></i> Where science meets animal love</span>
+          <span><i class="ri-stethoscope-line"></i> Licensed PDHI veterinarians</span>
+          <span><i class="ri-shield-check-line"></i> ISO-7 surgical theater</span>
+        </div>
+      </div>
+      <div class="stats__grid">
+        <div class="stat"><span class="stat__num" data-counter="12000" data-suffix="+">0</span><span class="stat__label">Animals treated</span></div>
+        <div class="stat"><span class="stat__num" data-counter="25" data-suffix="+">0</span><span class="stat__label">Licensed veterinarians</span></div>
+        <div class="stat"><span class="stat__num" data-counter="10">0</span><span class="stat__label">Years of service</span></div>
+        <div class="stat"><span class="stat__num" data-counter="98" data-suffix="%">0</span><span class="stat__label">Owner satisfaction</span></div>
+        <div class="stat"><span class="stat__num" data-counter="150" data-suffix="+">0</span><span class="stat__label">Species handled</span></div>
+        <div class="stat"><span class="stat__num">24/7</span><span class="stat__label">Emergency availability</span></div>
+      </div>
+    </section>
+
+    <!-- 05. About -->
+    <section class="about" id="about" data-section="about" data-theme="light">
+      <div class="about__col about__col--copy">
+        <span class="eyebrow">— About</span>
+        <h2 class="display"><span class="serif italic">A clinic</span> built on compassion, <span class="serif italic">a hospital</span> built on science.</h2>
+        <p class="lead">Teman Satwa was founded by veterinarians who believe every animal — whether a pampered house cat, a working farm horse, or a rare zoo resident — deserves the same level of compassionate, evidence-based care. We combine cutting-edge diagnostics with a deeply human (and animal) touch, because healing begins with trust.</p>
+        <p>Established in 2015 in the heart of Bogor, Teman Satwa has grown from a single-room practice into a full-service veterinary hospital, training center, and zoo consultancy. Our team of 25+ licensed veterinarians and animal behaviorists handles everything from routine wellness checks to complex surgical interventions, exotic species management, and outbreak response.</p>
+        <ul class="about__pills">
+          <li><i class="ri-award-line"></i> PDHI certified</li>
+          <li><i class="ri-microscope-line"></i> In-house lab</li>
+          <li><i class="ri-leaf-line"></i> Eco-conscious</li>
+          <li><i class="ri-team-line"></i> Multi-species</li>
+        </ul>
+      </div>
+      <div class="about__col about__col--media">
+        <figure class="about__figure" data-parallax="0.3">
+          <img src="https://images.unsplash.com/photo-1612531386530-97286d97c2d2?auto=format&fit=crop&w=1400&q=80" alt="Veterinarian gently examining a dog" loading="lazy" />
+          <figcaption>Dr. Nadia Rahman · Small Animal Internal Medicine</figcaption>
+        </figure>
+        <div class="about__sticker" data-parallax="1.2">
+          <i class="ri-shield-star-line"></i>
+          <span>Since<br/><strong>2015</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. Services -->
+    <section class="services" id="services" data-section="services" data-theme="cream">
+      <header class="section-head">
+        <span class="eyebrow">— Services</span>
+        <h2 class="display">From hamsters to <span class="serif italic">elephants</span> — one team for every species.</h2>
+        <p>Thirty signature services across pet, farm, zoo and exotic medicine — all delivered with hospital-grade rigor and sanctuary-grade warmth.</p>
+        <div class="services__filters" data-filters>
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="Pet">Pet</button>
+          <button class="chip" data-filter="Farm">Farm</button>
+          <button class="chip" data-filter="Zoo">Zoo</button>
+          <button class="chip" data-filter="Exotic">Exotic</button>
+          <button class="chip" data-filter="Emergency">Emergency</button>
+        </div>
+      </header>
+      <div class="services__grid" data-services-grid></div>
+      <div class="services__cta">
+        <a href="#book" class="btn btn--primary" data-cursor-target="cta">Browse all 30 services <i class="ri-arrow-right-line"></i></a>
+      </div>
+    </section>
+
+    <!-- 07. Species Explorer (horizontal scroll) -->
+    <section class="species" id="species" data-section="species" data-theme="forest">
+      <header class="section-head section-head--centered">
+        <span class="eyebrow">— Species Explorer</span>
+        <h2 class="display"><span class="serif italic">A specialist</span> for every species.</h2>
+        <p>Scroll horizontally — meet the lead vet for each animal family we serve.</p>
+      </header>
+      <div class="species__pin" data-species-pin>
+        <div class="species__track" data-species-track></div>
+      </div>
+    </section>
+
+    <!-- 08. Interactive Tools -->
+    <section class="tools" id="tools" data-section="tools" data-theme="cream">
+      <header class="section-head">
+        <span class="eyebrow">— Interactive Tools</span>
+        <h2 class="display"><span class="serif italic">Five tools</span> to help you decide before you book.</h2>
+      </header>
+      <div class="tools__grid">
+        <button class="tool-card" data-tool="quiz" data-cursor-target="cta">
+          <i class="ri-pulse-line"></i>
+          <h3>Animal Health Quiz</h3>
+          <p>Six questions, instant traffic-light score.</p>
+          <span class="tool-card__cta">Start quiz <i class="ri-arrow-right-up-line"></i></span>
+        </button>
+        <button class="tool-card" data-tool="symptom" data-cursor-target="cta">
+          <i class="ri-stethoscope-line"></i>
+          <h3>Symptom Checker</h3>
+          <p>Decision tree for triage — knows when to send you to ER.</p>
+          <span class="tool-card__cta">Open checker <i class="ri-arrow-right-up-line"></i></span>
+        </button>
+        <button class="tool-card" data-tool="vaccine" data-cursor-target="cta">
+          <i class="ri-syringe-line"></i>
+          <h3>Vaccine Tracker</h3>
+          <p>Animated timeline of every shot your pet needs.</p>
+          <span class="tool-card__cta">Check schedule <i class="ri-arrow-right-up-line"></i></span>
+        </button>
+        <button class="tool-card" data-tool="grooming" data-cursor-target="cta">
+          <i class="ri-scissors-2-line"></i>
+          <h3>Grooming Selector</h3>
+          <p>Pick a breed, preview a style, book the slot.</p>
+          <span class="tool-card__cta">Try selector <i class="ri-arrow-right-up-line"></i></span>
+        </button>
+        <button class="tool-card" data-tool="species-card" data-cursor-target="cta">
+          <i class="ri-compass-3-line"></i>
+          <h3>Species Profile</h3>
+          <p>Deep-dive cards for every animal family we serve.</p>
+          <span class="tool-card__cta">Explore species <i class="ri-arrow-right-up-line"></i></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 09. Doctors -->
+    <section class="doctors" id="doctors" data-section="doctors" data-theme="light">
+      <header class="section-head">
+        <span class="eyebrow">— The Hands That Heal</span>
+        <h2 class="display"><span class="serif italic">Meet</span> the doctors.</h2>
+        <p>Hover any card to read specialties. All licensed PDHI, all accepting new patients.</p>
+      </header>
+      <div class="doctors__grid" data-doctors-grid></div>
+    </section>
+
+    <!-- 10. Facility Tour (pinned horizontal) -->
+    <section class="facility" id="facility" data-section="facility" data-theme="dark">
+      <header class="section-head section-head--centered">
+        <span class="eyebrow">— Facility Tour</span>
+        <h2 class="display"><span class="serif italic">A space</span> designed for healing.</h2>
+      </header>
+      <div class="facility__pin" data-facility-pin>
+        <div class="facility__track" data-facility-track></div>
+      </div>
+    </section>
+
+    <!-- 11. Knowledge Hub -->
+    <section class="knowledge" id="knowledge" data-section="knowledge" data-theme="cream">
+      <header class="section-head">
+        <span class="eyebrow">— Knowledge Hub</span>
+        <h2 class="display"><span class="serif italic">Know more,</span> protect better.</h2>
+        <div class="knowledge__filters" data-knowledge-filters>
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="Tips">Tips</button>
+          <button class="chip" data-filter="Facts">Facts</button>
+          <button class="chip" data-filter="Prevention">Prevention</button>
+          <button class="chip" data-filter="Emergency">Emergency</button>
+        </div>
+      </header>
+      <div class="knowledge__grid" data-knowledge-grid></div>
+    </section>
+
+    <!-- 12. Gallery -->
+    <section class="gallery" id="gallery" data-section="gallery" data-theme="light">
+      <header class="section-head">
+        <span class="eyebrow">— Life at Teman Satwa</span>
+        <h2 class="display"><span class="serif italic">Real days,</span> real animals, real recovery.</h2>
+      </header>
+      <div class="gallery__grid" data-gallery-grid></div>
+      <div class="gallery__marquee" data-marquee>
+        <div class="gallery__track" data-gallery-marquee></div>
+      </div>
+    </section>
+
+    <!-- 13. Trust Indicators -->
+    <section class="trust" data-section="trust" data-theme="forest">
+      <header class="section-head section-head--centered">
+        <span class="eyebrow">— Trust Indicators</span>
+        <h2 class="display"><span class="serif italic">Why thousands</span> of pet owners trust Teman Satwa.</h2>
+      </header>
+      <div class="trust__grid" data-trust-grid></div>
+    </section>
+
+    <!-- 14. Reviews -->
+    <section class="reviews" data-section="reviews" data-theme="cream">
+      <header class="section-head">
+        <span class="eyebrow">— Reviews</span>
+        <h2 class="display"><span class="serif italic">Stories</span> from pet families.</h2>
+        <div class="reviews__rating">
+          <div class="reviews__stars" aria-label="4.9 of 5">
+            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+          </div>
+          <span><strong>4.9</strong> / 5.0 · 2,847 verified reviews</span>
+        </div>
+      </header>
+      <div class="reviews__viewport">
+        <div class="reviews__track" data-reviews-track></div>
+      </div>
+      <div class="reviews__controls">
+        <button class="iconbtn" data-reviews-prev aria-label="Previous review"><i class="ri-arrow-left-line"></i></button>
+        <button class="iconbtn" data-reviews-next aria-label="Next review"><i class="ri-arrow-right-line"></i></button>
+      </div>
+    </section>
+
+    <!-- 15. Testimonials -->
+    <section class="testimonials" data-section="testimonials" data-theme="light">
+      <header class="section-head">
+        <span class="eyebrow">— Testimonials</span>
+        <h2 class="display"><span class="serif italic">Real animals.</span> Real recovery. <span class="serif italic">Real stories.</span></h2>
+      </header>
+      <div class="testimonials__grid" data-testimonials-grid></div>
+    </section>
+
+    <!-- 16. Tips & Tricks -->
+    <section class="tips" data-section="tips" data-theme="cream">
+      <header class="section-head">
+        <span class="eyebrow">— Tips &amp; Tricks</span>
+        <h2 class="display"><span class="serif italic">Quick wins</span> for healthier animals.</h2>
+      </header>
+      <div class="tips__grid" data-tips-grid></div>
+    </section>
+
+    <!-- 17. Promotions -->
+    <section class="promos" data-section="promos" data-theme="forest">
+      <header class="section-head">
+        <span class="eyebrow">— This Month</span>
+        <h2 class="display"><span class="serif italic">Promotions</span> &amp; community drives.</h2>
+      </header>
+      <div class="promos__rail" data-promos-rail></div>
+    </section>
+
+    <!-- 18. Emergency CTA -->
+    <section class="emergency" id="emergency" data-section="emergency" data-theme="dark">
+      <div class="emergency__bg" aria-hidden="true"></div>
+      <div class="emergency__inner">
+        <span class="eyebrow">— Emergency</span>
+        <h2 class="display">Animal emergency? <br/><span class="serif italic">Don't wait.</span></h2>
+        <a href="tel:+62800728922" class="emergency__phone" data-cursor-target="cta">
+          <span class="emergency__pulse"></span>
+          <i class="ri-phone-fill"></i>
+          <span class="emergency__num">+62 800-SATWA-24</span>
+        </a>
+        <p class="emergency__hint">24/7 critical-care team on standby. If your animal shows any of the following, call now:</p>
+        <ul class="emergency__list">
+          <li><i class="ri-alert-line"></i> Suspected poisoning or toxin ingestion</li>
+          <li><i class="ri-alert-line"></i> Snake bite (pet or handler)</li>
+          <li><i class="ri-alert-line"></i> Seizures or loss of consciousness</li>
+          <li><i class="ri-alert-line"></i> Severe trauma (vehicle, fall)</li>
+          <li><i class="ri-alert-line"></i> Suspected Rabies or NiV exposure</li>
+          <li><i class="ri-alert-line"></i> Difficulty breathing</li>
+          <li><i class="ri-alert-line"></i> Uncontrolled bleeding</li>
+          <li><i class="ri-alert-line"></i> Labor complications</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 19. Appointment -->
+    <section class="book" id="book" data-section="book" data-theme="light">
+      <header class="section-head">
+        <span class="eyebrow">— Book a Visit</span>
+        <h2 class="display"><span class="serif italic">Eight steps,</span> two minutes, one happier animal.</h2>
+      </header>
+      <div class="book__shell" data-book>
+        <ol class="book__progress" data-book-progress>
+          <li class="is-active"><span>1</span> Type</li>
+          <li><span>2</span> Animal</li>
+          <li><span>3</span> Service</li>
+          <li><span>4</span> Doctor</li>
+          <li><span>5</span> Date</li>
+          <li><span>6</span> Details</li>
+          <li><span>7</span> Review</li>
+          <li><span>8</span> Done</li>
+        </ol>
+        <div class="book__panel" data-book-panel></div>
+      </div>
+    </section>
+
+    <!-- 20. Partners -->
+    <section class="partners" data-section="partners" data-theme="cream">
+      <header class="section-head section-head--centered">
+        <span class="eyebrow">— In Partnership With</span>
+        <h2 class="display">Trusted by <span class="serif italic">institutions</span> across Indonesia.</h2>
+      </header>
+      <div class="partners__marquee" data-marquee>
+        <div class="partners__track">
+          <span>PDHI · Persatuan Dokter Hewan Indonesia</span>
+          <span>WHO · Animal Health Division</span>
+          <span>IPB University · Faculty of Veterinary Medicine</span>
+          <span>Royal Canin</span>
+          <span>Hill's Science Diet</span>
+          <span>Bogor Zoo Authority</span>
+          <span>Pet Insurance Indonesia</span>
+          <span>PDHI · Persatuan Dokter Hewan Indonesia</span>
+          <span>WHO · Animal Health Division</span>
+          <span>IPB University · Faculty of Veterinary Medicine</span>
+          <span>Royal Canin</span>
+          <span>Hill's Science Diet</span>
+          <span>Bogor Zoo Authority</span>
+          <span>Pet Insurance Indonesia</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 21. Footer -->
+  <footer class="footer" data-section="footer" data-theme="dark">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <svg class="footer__logo" viewBox="0 0 40 40" aria-hidden="true">
+          <path fill="#F8F5EF" d="M20 36 C8 28 4 20 8 12 C12 5 19 7 20 13 C21 7 28 5 32 12 C36 20 32 28 20 36 Z" />
+          <path fill="#F4A847" d="M20 22 c-3 0 -5 2 -5 5 c0 3 2 5 5 5 s5 -2 5 -5 c0 -3 -2 -5 -5 -5 z" />
+        </svg>
+        <p class="footer__tagline">Where science meets animal love.</p>
+        <p class="footer__addr">Jl. Kebun Raya No. 88<br/>Bogor, Jawa Barat, Indonesia</p>
+        <p class="footer__addr"><strong>+62 812-XXXX-XXXX</strong><br/>hello@temansatwa.id</p>
+      </div>
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="#services" data-cursor-target="link">Services</a></li>
+          <li><a href="#doctors" data-cursor-target="link">Doctors</a></li>
+          <li><a href="#facility" data-cursor-target="link">Facility</a></li>
+          <li><a href="#knowledge" data-cursor-target="link">Knowledge</a></li>
+          <li><a href="#book" data-cursor-target="link">Book Appointment</a></li>
+          <li><a href="#emergency" data-cursor-target="link">Emergency</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon–Sat · 08.00–21.00</li>
+          <li>Sunday · 09.00–17.00</li>
+          <li>Emergency · 24/7</li>
+          <li>Farm Mobile · By appointment</li>
+        </ul>
+      </div>
+      <div class="footer__col footer__col--newsletter">
+        <h4>Pet health, in your inbox.</h4>
+        <p>Monthly notes from our vets — vaccinations, seasonal care, behavior tips.</p>
+        <form class="newsletter" data-newsletter onsubmit="return false;">
+          <input type="email" placeholder="you@temansatwa.id" required aria-label="Email address" />
+          <button type="submit" class="btn btn--accent" data-cursor-target="cta">Subscribe <i class="ri-arrow-right-line"></i></button>
+        </form>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram" data-cursor-target="link"><i class="ri-instagram-line"></i></a>
+          <a href="#" aria-label="TikTok" data-cursor-target="link"><i class="ri-tiktok-line"></i></a>
+          <a href="#" aria-label="YouTube" data-cursor-target="link"><i class="ri-youtube-line"></i></a>
+          <a href="#" aria-label="WhatsApp" data-cursor-target="link"><i class="ri-whatsapp-line"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Teman Satwa Veterinary Hospital and Zoo · Built by Rizal Fadhilah</span>
+      <span><a href="#" data-cursor-target="link">Privacy</a> · <a href="#" data-cursor-target="link">Terms</a> · <a href="#" data-cursor-target="link">Cookies</a></span>
+    </div>
+  </footer>
+
+  <!-- Modal root for tools -->
+  <div class="modal" data-modal aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__shell" role="dialog" aria-modal="true">
+      <button class="modal__close" data-modal-close aria-label="Close"><i class="ri-close-line"></i></button>
+      <div class="modal__body" data-modal-body></div>
+    </div>
+  </div>
+
+  <!-- Lightbox for gallery -->
+  <div class="lightbox" data-lightbox aria-hidden="true">
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <button class="lightbox__close" data-lightbox-close aria-label="Close"><i class="ri-close-line"></i></button>
+    <img alt="" data-lightbox-img />
+  </div>
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+
+  <!-- App -->
+  <script src="scripts/data.js"></script>
+  <script src="scripts/cursor.js"></script>
+  <script src="scripts/tools.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
